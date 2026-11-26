@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFD25A">
+<title>Feliz cumpleaños 💛</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500;1,9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sun:#FFD25A;
+  --plum:#3B0F33;
+  --bougain:#C9255F;
+  --petal:#F06BB8;
+  --white:#FFFBEF;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --hand:"Caveat","Segoe Script","Bradley Hand",cursive;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--sun);color:var(--plum);font-family:var(--serif);font-size:1.3rem;line-height:1.6;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+
+/* Portada */
+.hero{position:relative;min-height:100svh;min-height:100vh;color:var(--sun);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-start;padding:max(2.5rem,env(safe-area-inset-top)) 1.5rem 2rem}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;z-index:0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(59,15,51,.82) 0%,rgba(59,15,51,.45) 32%,rgba(59,15,51,0) 55%)}
+.hero>*:not(img):not(.petals){position:relative;z-index:2}
+.hero .hola{font-style:italic;font-weight:500;font-size:1.6rem}
+.hero h1{font-weight:800;font-size:clamp(3.2rem,15vw,6.5rem);line-height:.92;letter-spacing:-.02em;margin-top:.4rem;font-variation-settings:"opsz" 144}
+.petals{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.petals i{position:absolute;top:-8%;width:14px;height:20px;background:var(--petal);border-radius:0 100% 0 100%;opacity:.95;animation:fall linear infinite}
+.petals i.y{background:#FFC928;border-radius:50% 50% 50% 50%/80% 80% 20% 20%}
+.petals i.fw{background:none;border-radius:0;width:34px;height:34px}
+.petals i.fw svg{width:100%;height:100%;display:block}
+@keyframes fall{to{transform:translate(var(--dx),115vh) rotate(var(--rot))}}
+
+/* Bloques de texto */
+.block{max-width:34rem;margin:0 auto;padding:4.5rem 1.5rem 0}
+.block p{max-width:28em}
+.lead{font-size:1.9rem;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+
+/* Fotos en arco */
+.arch{position:relative;width:min(78%,340px);aspect-ratio:3/4;margin:2.5rem auto 0}
+.arch.izq{margin-left:0}
+.arch.der{margin-right:0}
+.arch::after{content:"";position:absolute;inset:0;border:3px solid var(--bougain);border-radius:999px 999px 22px 22px;transform:translate(12px,12px);pointer-events:none}
+.arch.izq::after{transform:translate(-12px,12px)}
+.arch img,.arch video{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 22px 22px;background:var(--plum)}
+.arch video{cursor:pointer}
+.hint{margin-top:1.6rem;font-size:1rem;font-style:italic;opacity:.8}
+
+/* Flores */
+.fl{position:absolute;z-index:2;width:64px;height:64px;left:-24px;bottom:-16px;transform:rotate(-12deg);pointer-events:none}
+.fl.b{width:44px;height:44px;left:28px;bottom:-28px;transform:rotate(15deg)}
+.izq .fl{left:auto;right:-24px}
+.izq .fl.b{left:auto;right:28px}
+.guirnalda{display:flex;justify-content:center;align-items:center;gap:.3rem;margin:4rem auto 0}
+.guirnalda svg{width:46px;height:46px}
+.guirnalda svg:nth-child(odd){transform:rotate(-10deg)}
+.guirnalda svg:nth-child(even){width:38px;height:38px;transform:rotate(14deg)}
+.cierre .guirnalda{margin:0 auto 3.5rem}
+
+/* Cierre */
+.cierre{margin-top:6rem;background:var(--plum);color:var(--sun);padding:5rem 1.5rem calc(4rem + env(safe-area-inset-bottom))}
+.cierre .in{max-width:34rem;margin:0 auto}
+.cierre .arch{margin-top:0;margin-bottom:3rem}
+.cierre h2{font-weight:800;font-size:clamp(2.4rem,11vw,4.2rem);line-height:1;letter-spacing:-.02em;font-variation-settings:"opsz" 144}
+.firma{margin-top:3rem;font-family:var(--hand);font-weight:600;font-size:2rem;line-height:1.25;color:var(--white)}
+.firma b{display:block;font-weight:600;color:var(--petal);margin-top:.2rem}
+
+:focus-visible{outline:3px solid var(--bougain);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.petals{display:none}}
+@media (min-width:700px){body{font-size:1.45rem}.block{max-width:40rem}.lead{font-size:2.3rem}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="girasol" viewBox="0 0 100 100"><g fill="#F2A200"><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(0.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(22.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(45.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(67.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(90.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(112.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(135.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(157.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(180.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(202.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(225.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(247.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(270.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(292.5 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(315.0 50 50)"/><ellipse cx="50" cy="17" rx="7.5" ry="16" transform="rotate(337.5 50 50)"/></g><g fill="#FFCB2E"><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(11.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(33.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(56.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(78.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(101.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(123.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(146.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(168.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(191.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(213.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(236.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(258.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(281.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(303.75 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(326.25 50 50)"/><ellipse cx="50" cy="23" rx="7" ry="14" transform="rotate(348.75 50 50)"/></g><circle cx="50" cy="50" r="19" fill="#4E2C0E"/><circle cx="50" cy="50" r="14.5" fill="#6B3F14"/><g fill="#3A200A"><circle cx="48.5" cy="51.4" r="1.1"/><circle cx="50.3" cy="47.0" r="1.1"/><circle cx="52.2" cy="52.9" r="1.1"/><circle cx="45.9" cy="49.3" r="1.1"/><circle cx="54.0" cy="47.5" r="1.1"/><circle cx="48.7" cy="55.0" r="1.1"/><circle cx="47.4" cy="45.1" r="1.1"/><circle cx="55.6" cy="52.0" r="1.1"/><circle cx="44.2" cy="52.4" r="1.1"/><circle cx="52.8" cy="44.0" r="1.1"/><circle cx="52.1" cy="56.6" r="1.1"/><circle cx="43.7" cy="46.4" r="1.1"/><circle cx="57.4" cy="48.4" r="1.1"/><circle cx="45.5" cy="56.4" r="1.1"/><circle cx="48.9" cy="41.9" r="1.1"/><circle cx="56.4" cy="55.4" r="1.1"/><circle cx="41.3" cy="50.4" r="1.1"/><circle cx="56.3" cy="43.7" r="1.1"/><circle cx="49.6" cy="59.1" r="1.1"/><circle cx="44.0" cy="42.8" r="1.1"/><circle cx="59.5" cy="51.3" r="1.1"/><circle cx="41.9" cy="55.6" r="1.1"/><circle cx="52.2" cy="40.2" r="1.1"/><circle cx="55.1" cy="58.9" r="1.1"/><circle cx="40.0" cy="46.8" r="1.1"/><circle cx="59.7" cy="45.5" r="1.1"/><circle cx="45.8" cy="60.1" r="1.1"/><circle cx="46.2" cy="39.6" r="1.1"/><circle cx="60.0" cy="55.2" r="1.1"/><circle cx="38.9" cy="53.0" r="1.1"/><circle cx="56.3" cy="40.1" r="1.1"/><circle cx="52.1" cy="61.7" r="1.1"/><circle cx="40.4" cy="42.7" r="1.1"/><circle cx="62.2" cy="48.9" r="1.1"/><circle cx="41.6" cy="59.2" r="1.1"/><circle cx="50.0" cy="37.4" r="1.1"/><circle cx="58.6" cy="59.4" r="1.1"/><circle cx="37.1" cy="48.9" r="1.1"/><circle cx="60.4" cy="42.0" r="1.1"/><circle cx="47.7" cy="63.1" r="1.1"/></g></symbol>
+<symbol id="rosa" viewBox="0 0 100 100"><ellipse cx="22" cy="78" rx="8" ry="15" transform="rotate(50 22 78)" fill="#3E7B3A"/><ellipse cx="78" cy="78" rx="8" ry="15" transform="rotate(-50 78 78)" fill="#3E7B3A"/><g fill="#E0457B" stroke="#A8174C" stroke-width="1.5"><circle cx="50" cy="25" r="21"/><circle cx="75" cy="43" r="21"/><circle cx="66" cy="72" r="21"/><circle cx="34" cy="72" r="21"/><circle cx="25" cy="43" r="21"/></g><circle cx="50" cy="52" r="31" fill="#C9255F" stroke="#8E1043" stroke-width="1.5"/><g fill="#D93A70" stroke="#8E1043" stroke-width="1.5"><circle cx="50" cy="42" r="20"/><circle cx="60" cy="54" r="16"/><circle cx="42" cy="58" r="14"/></g><path d="M50 52c-6-1-8-8-3-11 6-3 12 3 9 9-3 5-11 4-12-2" fill="none" stroke="#8E1043" stroke-width="2" stroke-linecap="round"/></symbol>
+</defs></svg>
+
+<header class="hero">
+  <img src="media/IMG_7757.jpg" alt="Ella caminando entre muros de buganvilias moradas">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <p class="hola">Hola Mona,</p>
+  <h1>Feliz<br>cumpleaños</h1>
+</header>
+
+<main>
+  <section class="block">
+    <p class="lead">No creas que me olvidé de esta fecha tan importante.</p>
+  </section>
+
+  <div class="guirnalda" aria-hidden="true"><svg><use href="#girasol"/></svg><svg><use href="#rosa"/></svg><svg><use href="#girasol"/></svg><svg><use href="#rosa"/></svg><svg><use href="#girasol"/></svg></div>
+
+  <section class="block">
+    <p>Realmente de todo corazón espero que pases un feliz cumpleaños, me haría muy feliz verte lograr todos los propósitos y metas que tienes hoy y a futuro, sigue adelante tu siempre puedes con todo,</p>
+    <figure class="arch der"><img src="media/IMG_8280.jpg" alt="Ella saludando frente al Santuario de Las Lajas" loading="lazy"><svg class="fl a" aria-hidden="true"><use href="#girasol"/></svg><svg class="fl b" aria-hidden="true"><use href="#rosa"/></svg></figure>
+  </section>
+
+  <section class="block">
+    <p>Sigue con esa hermosa sonrisa que te caracteriza, con ese humor que muy pocos entienden, con esa forma que muy poca gente es digna de admirar, que todo eso te hace única y la mujer que muchos desearían.</p>
+    <figure class="arch izq"><img src="media/IMG_8193.jpg" alt="Ella sonriendo junto a una llama adornada con flores rosadas" loading="lazy"><svg class="fl a" aria-hidden="true"><use href="#girasol"/></svg><svg class="fl b" aria-hidden="true"><use href="#rosa"/></svg></figure>
+  </section>
+
+  <section class="block">
+    <p>Todo lo que está en este mensaje nace puramente del corazón y el amor que aún guardo.</p>
+    <figure class="arch der">
+      <video id="deseo" src="media/IMG_7927.mp4" poster="media/poster.jpg" muted loop playsinline preload="metadata" aria-label="Video: ella soplando un diente de león"></video><svg class="fl a" aria-hidden="true"><use href="#girasol"/></svg><svg class="fl b" aria-hidden="true"><use href="#rosa"/></svg>
+    </figure>
+    <p class="hint" id="hint">Toca el video para activar el sonido.</p>
+  </section>
+</main>
+
+<footer class="cierre">
+  <div class="in">
+    <div class="guirnalda" aria-hidden="true"><svg><use href="#girasol"/></svg><svg><use href="#rosa"/></svg><svg><use href="#girasol"/></svg><svg><use href="#rosa"/></svg><svg><use href="#girasol"/></svg></div>
+    <figure class="arch izq"><img src="media/IMG_8285.jpg" alt="Ella apoyada en una baranda frente a una cascada" loading="lazy"><svg class="fl a" aria-hidden="true"><use href="#girasol"/></svg><svg class="fl b" aria-hidden="true"><use href="#rosa"/></svg></figure>
+    <h2>Feliz cumpleaños hermosa 💛</h2>
+    <p class="firma">Atentamente,<b>Tu amigo al que todavia traes loco, tu negro.</b><b>"Pa ser nada, mejor somos amigos" - De ahogao al sombrero, Silvestre Dangond</b></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // Pétalos: solo en la portada
+  var box=document.getElementById('petals');
+  if(box&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var NS='<svg viewBox="0 0 100 100"><use href="#';
+    for(var i=0;i<22;i++){
+      var p=document.createElement('i'),r=Math.random();
+      if(i<8){p.className='fw';p.innerHTML=NS+(i%2?'rosa':'girasol')+'"/></svg>';}
+      else if(r>.5){p.className='y';}
+      p.style.left=(Math.random()*100)+'%';
+      p.style.setProperty('--dx',(Math.random()*120-60)+'px');
+      p.style.setProperty('--rot',(Math.random()*600+200)+'deg');
+      p.style.animationDuration=(8+Math.random()*7)+'s';
+      p.style.animationDelay=(-Math.random()*14)+'s';
+      box.appendChild(p);
+    }
+  }
+  // Video: se reproduce al verse y el toque activa/desactiva el sonido
+  var v=document.getElementById('deseo'),h=document.getElementById('hint');
+  if(v){
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if(e.isIntersecting){var r=v.play();if(r&&r.catch)r.catch(function(){});}else{v.pause();}
+        });
+      },{threshold:.5}).observe(v);
+    }
+    v.addEventListener('click',function(){
+      v.muted=!v.muted;
+      v.play().catch(function(){});
+      if(h)h.textContent=v.muted?'Toca el video para activar el sonido.':'Toca otra vez para silenciar.';
+    });
+  }
+})();
+</script>
+</body>
+</html>
